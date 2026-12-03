@@ -14,4 +14,4 @@ I have spent two decades leading operations across Africa, the Middle East, Euro
 - [about.me](https://about.me/afamefunaegenti)
 - [Vimeo](https://vimeo.com/afamefunaegenti)
 - [Flickr](https://www.flickr.com/people/afamefunaegenti/)
-- [Gravatar](https://gravatar.com/wondrousb29195962e)
+- [Gravatar](https://gravatar.com/afamefunaegenti)
